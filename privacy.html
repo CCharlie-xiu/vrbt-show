@@ -4,82 +4,298 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>VRBT Show – Privacy Policy</title>
+<meta name="description" content="Privacy Policy for VRBT Show by Chengdu Changyou Tiandi Technology Co., Ltd.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Noto+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-  body { font-family: -apple-system, "Helvetica Neue", "Noto Sans Thai", sans-serif; max-width: 720px; margin: 0 auto; padding: 32px 20px; line-height: 1.6; color: #1d1d1f; }
-  h1 { color: #F50039; }
-  section { margin-bottom: 40px; }
-  a { color: #F50039; }
-  nav a { margin-right: 16px; }
+  :root {
+    --ink: #17191d;
+    --ink-soft: rgba(23, 25, 29, 0.72);
+    --ink-mute: rgba(23, 25, 29, 0.48);
+    --edge: rgba(23, 25, 29, 0.10);
+    --edge-strong: rgba(23, 25, 29, 0.16);
+    --paper: #ffffff;
+    --page: #f5f6fa;
+    --brand: #ff0034;
+    --brand-soft: rgba(255, 0, 52, 0.08);
+    --shadow: 0 18px 50px rgba(23, 25, 29, 0.06);
+    --radius: 20px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    color: var(--ink);
+    background:
+      radial-gradient(1200px 480px at 12% -10%, rgba(255,0,52,0.10), transparent 60%),
+      radial-gradient(900px 420px at 100% 0%, rgba(23,25,29,0.05), transparent 55%),
+      var(--page);
+    font-family: "Manrope", "Noto Sans Thai", -apple-system, BlinkMacSystemFont, sans-serif;
+    line-height: 1.65;
+    font-size: 16px;
+  }
+  a { color: var(--brand); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  a:hover { opacity: 0.88; }
+  .shell { width: min(860px, calc(100% - 32px)); margin: 0 auto; padding: 28px 0 72px; }
+  .topbar {
+    position: sticky; top: 0; z-index: 20;
+    display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    padding: 14px 0 12px;
+    backdrop-filter: blur(14px);
+    background: color-mix(in srgb, var(--page) 82%, transparent);
+    border-bottom: 1px solid transparent;
+  }
+  .topbar.is-stuck { border-bottom-color: var(--edge); }
+  .brand {
+    display: flex; align-items: center; gap: 10px; min-width: 0;
+    color: inherit; text-decoration: none;
+  }
+  .mark {
+    width: 34px; height: 34px; border-radius: 10px;
+    background: linear-gradient(145deg, #ff335c, var(--brand));
+    box-shadow: inset 0 0 0 1px rgba(255,255,255,0.25);
+    display: grid; place-items: center;
+    color: #fff; font-weight: 700; font-size: 13px; letter-spacing: -0.02em;
+  }
+  .brand strong { font-size: 15px; font-weight: 700; letter-spacing: -0.02em; }
+  .brand span { display: block; font-size: 12px; color: var(--ink-mute); font-weight: 500; }
+  .langs {
+    display: inline-flex; padding: 4px;
+    border: 1px solid var(--edge);
+    background: rgba(255,255,255,0.72);
+    border-radius: 999px;
+    gap: 2px;
+  }
+  .langs button {
+    appearance: none; border: 0; background: transparent;
+    padding: 8px 12px; border-radius: 999px;
+    font: inherit; font-size: 13px; font-weight: 600;
+    color: var(--ink-soft); cursor: pointer;
+  }
+  .langs button[aria-selected="true"] {
+    background: var(--ink); color: #fff;
+  }
+  .hero {
+    margin-top: 28px;
+    padding: 28px 28px 24px;
+    border-radius: calc(var(--radius) + 4px);
+    background:
+      linear-gradient(180deg, rgba(255,255,255,0.96), rgba(255,255,255,0.88)),
+      var(--paper);
+    border: 1px solid var(--edge);
+    box-shadow: var(--shadow);
+  }
+  .eyebrow {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-size: 12px; font-weight: 600; color: var(--brand);
+    background: var(--brand-soft);
+    border: 1px solid color-mix(in srgb, var(--brand) 18%, transparent);
+    border-radius: 999px; padding: 6px 12px;
+  }
+  .hero h1 {
+    margin: 14px 0 10px;
+    font-size: clamp(28px, 5vw, 40px);
+    line-height: 1.15;
+    letter-spacing: -0.035em;
+    font-weight: 700;
+  }
+  .lede { margin: 0; color: var(--ink-soft); max-width: 58ch; }
+  .meta {
+    margin-top: 18px; display: grid; gap: 10px;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  }
+  .chip {
+    border: 1px solid var(--edge);
+    background: rgba(255,255,255,0.65);
+    border-radius: 14px;
+    padding: 12px 14px;
+  }
+  .chip b { display: block; font-size: 11px; color: var(--ink-mute); font-weight: 600; margin-bottom: 4px; }
+  .chip span { font-size: 13.5px; font-weight: 600; letter-spacing: -0.01em; word-break: break-word; }
+  .panel {
+    margin-top: 18px;
+    border-radius: var(--radius);
+    background: var(--paper);
+    border: 1px solid var(--edge);
+    box-shadow: var(--shadow);
+    padding: clamp(22px, 4vw, 36px);
+  }
+  .panel[hidden] { display: none !important; }
+  .prose :is(h1,h2) {
+    letter-spacing: -0.02em;
+    line-height: 1.25;
+    margin: 1.6em 0 0.55em;
+  }
+  .prose h1 { font-size: 1.45rem; }
+  .prose h2 {
+    font-size: 1.12rem;
+    padding-top: 0.35em;
+    border-top: 1px solid var(--edge);
+  }
+  .prose > :first-child { margin-top: 0; }
+  .prose > h2:first-child { border-top: 0; padding-top: 0; }
+  .prose p { margin: 0.75em 0; color: var(--ink-soft); }
+  .prose li { margin: 0.35em 0; color: var(--ink-soft); }
+  .prose ul { padding-left: 1.2em; }
+  .prose strong { color: var(--ink); font-weight: 650; }
+  .prose table {
+    width: 100%; border-collapse: collapse; margin: 1em 0;
+    font-size: 14px; overflow: hidden; border-radius: 12px;
+    border: 1px solid var(--edge);
+  }
+  .prose th, .prose td {
+    border-bottom: 1px solid var(--edge);
+    padding: 10px 12px; text-align: left; vertical-align: top;
+  }
+  .prose tr:last-child td { border-bottom: 0; }
+  .prose th { background: rgba(23,25,29,0.03); color: var(--ink); }
+  footer {
+    margin-top: 28px; color: var(--ink-mute); font-size: 13px;
+    display: flex; flex-wrap: wrap; gap: 8px 16px; justify-content: space-between;
+  }
+  @media (max-width: 560px) {
+    .shell { width: min(100% - 24px, 860px); }
+    .hero { padding: 22px 18px; }
+    .langs button { padding: 8px 10px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+  }
 </style>
 </head>
 <body>
-<h1>VRBT Show Privacy Policy</h1>
-<p>Last updated: September 30, 2026</p>
-<nav><a href="#th">ไทย</a><a href="#en">English</a><a href="#zh">简体中文</a></nav>
+  <div class="shell">
+    <header class="topbar" id="topbar">
+      <a class="brand" href="index.html">
+        <div class="mark">V</div>
+        <div>
+          <strong>VRBT Show</strong>
+          <span>Privacy Policy</span>
+        </div>
+      </a>
+      <div class="langs" role="tablist" aria-label="Language">
+        <button type="button" role="tab" id="tab-th" aria-selected="true" aria-controls="panel-th" data-lang="th">ไทย</button>
+        <button type="button" role="tab" id="tab-en" aria-selected="false" aria-controls="panel-en" data-lang="en">English</button>
+        <button type="button" role="tab" id="tab-zh" aria-selected="false" aria-controls="panel-zh" data-lang="zh">简体中文</button>
+      </div>
+    </header>
 
-<section id="th">
-  <h2>นโยบายความเป็นส่วนตัว</h2>
-  <p>VRBT Show ให้บริการโดย Chengdu Changyou Tiandi Technology Co., Ltd. ("เรา") นโยบายนี้อธิบายข้อมูลที่เราเก็บและวิธีที่เราใช้ข้อมูลนั้น</p>
-  <h3>ข้อมูลที่เราเก็บ</h3>
-  <ul>
-    <li><b>ไม่ต้องเข้าสู่ระบบ:</b> คุณสามารถเลือกดูและฟังตัวอย่างริงโทนได้โดยไม่ต้องให้ข้อมูลส่วนตัว</li>
-    <li><b>เมื่อเข้าสู่ระบบด้วยเบอร์โทรศัพท์:</b> เราเก็บหมายเลขโทรศัพท์ของคุณเพื่อส่งรหัสยืนยันและระบุบัญชี</li>
-    <li><b>เมื่อเข้าสู่ระบบด้วย Apple:</b> เราได้รับรหัสผู้ใช้จาก Apple และชื่อกับอีเมลหากคุณเลือกแชร์ (อาจเป็นอีเมลแบบซ่อนของ Apple)</li>
-    <li><b>การซื้อภายในแอป:</b> การชำระเงินดำเนินการโดย Apple เราได้รับเฉพาะข้อมูลธุรกรรมเพื่อเปิดใช้งานสิทธิ์ ไม่ได้รับข้อมูลบัตรของคุณ</li>
-    <li><b>ข้อมูลบนอุปกรณ์:</b> การตั้งค่า (เช่น ธีม) และข้อมูลเพลงที่กำลังเล่นสำหรับวิดเจ็ต จะเก็บไว้บนอุปกรณ์ของคุณเท่านั้น</li>
-  </ul>
-  <h3>การใช้ข้อมูล</h3>
-  <p>เราใช้ข้อมูลเพื่อให้บริการ จัดการบัญชี และเปิดใช้งานสิทธิ์สมาชิกเท่านั้น เราไม่ขายข้อมูลส่วนตัว ไม่ใช้ข้อมูลเพื่อโฆษณา และไม่ติดตามคุณข้ามแอปหรือเว็บไซต์อื่น</p>
-  <h3>การเก็บรักษาและการลบข้อมูล</h3>
-  <p>เราเก็บข้อมูลบัญชีตราบเท่าที่บัญชียังใช้งานอยู่ คุณสามารถขอลบบัญชีและข้อมูลได้โดยติดต่อเราที่อีเมลด้านล่าง</p>
-  <h3>เด็ก</h3>
-  <p>แอปนี้ไม่ได้มุ่งเก็บข้อมูลจากเด็กอายุต่ำกว่า 13 ปี</p>
-  <h3>ติดต่อเรา</h3>
-  <p><a href="mailto:chouxiucheng@gmail.com">chouxiucheng@gmail.com</a></p>
-</section>
+    <section class="hero">
+      <div class="eyebrow">Official policy · synced from app config</div>
+      <h1 id="hero-title">นโยบายความเป็นส่วนตัว</h1>
+      <p class="lede" id="hero-lede">นโยบายฉบับสมบูรณ์จากระบบหลังบ้านของ VRBT Show สำหรับผู้ใช้ในประเทศไทย</p>
+      <div class="meta">
+        <div class="chip"><b id="lbl-company">ผู้ให้บริการ</b><span>Chengdu Changyou Tiandi Technology Co., Ltd.</span></div>
+        <div class="chip"><b id="lbl-contact">ติดต่อ</b><span><a href="mailto:wangjianhui@cdcytd.com">wangjianhui@cdcytd.com</a></span></div>
+        <div class="chip"><b id="lbl-ops">ผู้ให้บริการเครือข่าย</b><span>TrueMove H · AIS</span></div>
+        <div class="chip"><b id="lbl-updated">อัปเดตล่าสุด</b><span id="updated-value">9 ธันวาคม 2026</span></div>
+      </div>
+    </section>
 
-<section id="en">
-  <h2>Privacy Policy</h2>
-  <p>VRBT Show is provided by Chengdu Changyou Tiandi Technology Co., Ltd. ("we"). This policy explains what information we collect and how we use it.</p>
-  <h3>Information we collect</h3>
-  <ul>
-    <li><b>Without signing in:</b> you can browse and preview ringtones without providing any personal information.</li>
-    <li><b>Phone number sign-in:</b> we collect your phone number to send a verification code and identify your account.</li>
-    <li><b>Sign in with Apple:</b> we receive a user identifier from Apple, and your name and email if you choose to share them (this may be an Apple private relay email).</li>
-    <li><b>In-app purchases:</b> payments are processed by Apple. We only receive transaction information needed to unlock your purchase; we never receive your card details.</li>
-    <li><b>On-device data:</b> your settings (such as appearance) and the now-playing information shown in the widget are stored only on your device.</li>
-  </ul>
-  <h3>How we use information</h3>
-  <p>We use information only to provide the service, manage your account and unlock memberships. We do not sell personal information, do not use it for advertising and do not track you across other apps or websites.</p>
-  <h3>Retention and deletion</h3>
-  <p>We keep account information for as long as your account is active. You can request deletion of your account and data by contacting us at the email below.</p>
-  <h3>Children</h3>
-  <p>The app is not directed at collecting information from children under 13.</p>
-  <h3>Contact us</h3>
-  <p><a href="mailto:chouxiucheng@gmail.com">chouxiucheng@gmail.com</a></p>
-</section>
+    <article class="panel prose" id="panel-th" role="tabpanel" aria-labelledby="tab-th">
+      <h1 id="th-1">นโยบายความเป็นส่วนตัว</h1><p>บริษัท เฉิงตู ฉางโหยว เทียนตี้ เทคโนโลยี จำกัด (Chengdu Changyou Tiandi Technology Co., Ltd.) (ที่อยู่จดทะเบียน: ชั้น 1 อาคาร 1 เลขที่ 51.53 ถนนลี่หมิน 2 ตำบลหัวหยาง เขตเมืองใหม่เทียนฝู เมืองเฉิงตู มณฑลเสฉวน ประเทศจีน) (ต่อไปนี้เรียกว่า "เรา") เป็นผู้ดำเนินการแอปวิดีโอเสียงรอสายต่างประเทศ (ต่อไปนี้เรียกว่า "แอป") และเป็นผู้ควบคุมข้อมูลส่วนบุคคล (Data Controller) ของข้อมูลส่วนบุคคลที่ได้รับการประมวลผลผ่านแอป แอปนี้ให้บริการแก่ผู้ใช้ในประเทศไทยในด้านการเรียกดู สั่งซื้อ ตั้งค่า และยกเลิกเนื้อหาวิดีโอเสียงรอสาย โดยเนื้อหาและความสามารถในการสั่งซื้อดำเนินการผ่านการเชื่อมต่อกับผู้ให้บริการโทรคมนาคม (True, AIS และอาจขยายไปยังผู้ให้บริการรายอื่นในอนาคต) และแพลตฟอร์ม Huawei</p><p>เราให้ความสำคัญอย่างยิ่งต่อการคุ้มครองข้อมูลส่วนบุคคลของท่าน และประมวลผลข้อมูลส่วนบุคคลของท่านตามพระราชบัญญัติคุ้มครองข้อมูลส่วนบุคคล พ.ศ. 2562 (ต่อไปนี้เรียกว่า "PDPA") กรุณาอ่านนโยบายนี้อย่างละเอียดก่อนใช้แอป การกด "ยอมรับ" หรือการใช้แอปต่อไป ถือว่าท่านได้เข้าใจและยอมรับเนื้อหาในนโยบายนี้แล้ว</p><h2 id="th-2">1. ข้อมูลส่วนบุคคลที่เราเก็บรวบรวม</h2><ol><li><strong>ข้อมูลบัญชีและข้อมูลระบุตัวตน</strong>: หมายเลขโทรศัพท์มือถือของท่าน บันทึกการส่งและตรวจสอบรหัสยืนยัน (OTP) และผลการระบุเครือข่ายผู้ให้บริการ (True / AIS)</li><li><strong>ข้อมูลการสั่งซื้อและธุรกรรม</strong>: สถานะการสมัคร/ยกเลิกบริการฟังก์ชันวิดีโอเสียงรอสาย บันทึกการสั่งซื้อ/ยกเลิก/ตั้งค่ากล่องเนื้อหาและเพลงเดี่ยวเป็นเสียงรอสาย ข้อมูลรอบสิทธิ์และบันทึกที่เกี่ยวข้องกับการเรียกเก็บเงิน (การเรียกเก็บเงินดำเนินการโดยเครือข่ายผู้ให้บริการของท่าน เราไม่เก็บรวบรวมข้อมูลบัตรธนาคารหรือบัญชีชำระเงินของท่านโดยตรง)</li><li><strong>ข้อมูลอุปกรณ์และบันทึกการใช้งาน</strong>: รุ่นอุปกรณ์ รุ่นระบบปฏิบัติการ รุ่นแอป การตั้งค่าภาษา ที่อยู่ IP เวลาเข้าใช้งานและบันทึกการดำเนินการ เพื่อรักษาความมั่นคงและความปลอดภัยของบริการ</li><li><strong>ข้อมูลที่ท่านให้โดยสมัครใจ</strong>: เนื้อหาที่ท่านส่งผ่านช่องทางข้อเสนอแนะหรือฝ่ายบริการลูกค้า (รวมถึงอีเมล) และข้อมูลติดต่อที่อยู่ในนั้น</li><li><strong>ข้อมูลที่เกี่ยวข้องกับการแจ้งเตือน</strong> (เวอร์ชันถัดไป): ตัวระบุการแจ้งเตือนของอุปกรณ์ ใช้เพื่อแจ้งเนื้อหาใหม่แก่ท่าน (ท่านสามารถปิดได้ในการตั้งค่าระบบ)</li><li><strong>ข้อมูลการวิเคราะห์และสถิติ (เก็บรวบรวมโดยอัตโนมัติผ่าน SDK)</strong>: แอปและหน้าเว็บเป้าหมาย (landing page) หน้าดาวน์โหลดที่เกี่ยวข้องได้เชื่อมต่อเครื่องมือวิเคราะห์ เช่น Google Analytics (รวมถึง Firebase) ซึ่งจะเก็บรวบรวมข้อมูลต่อไปนี้โดยอัตโนมัติเมื่อท่านเข้าชมหรือใช้งาน: ตัวระบุอุปกรณ์ (เช่น รหัสโฆษณาบนมือถือ (GAID/IDFA) หรือรหัสอินสแตนซ์แอปที่ Google สร้างขึ้น) รุ่นอุปกรณ์ รุ่นระบบปฏิบัติการ การตั้งค่าภาษา ความละเอียดหน้าจอ ที่อยู่ IP ข้อมูลเครือข่าย/ผู้ให้บริการ เหตุการณ์การเข้าชมและการโต้ตอบของแอปและหน้าเว็บ (การติดตั้ง การเปิดใช้งานครั้งแรก ความถี่ในการเปิดใช้ การคงอยู่ของผู้ใช้ การเข้าชมหน้าเว็บ การแตะองค์ประกอบต่าง ๆ (เช่น แตะปุ่มดาวน์โหลด ขอรหัสยืนยัน) ระยะเวลาเซสชัน) และพารามิเตอร์แหล่งที่มา (เช่น พารามิเตอร์ UTM) ข้อมูลดังกล่าวเก็บรวบรวมเพื่อการวิเคราะห์เชิงสถิติและโดยปกติไม่สามารถระบุตัวตนของท่านได้ด้วยตัวเอง อย่างไรก็ตาม เมื่อรวมกับข้อมูลอื่น เช่น หมายเลขโทรศัพท์ อาจถือเป็นข้อมูลส่วนบุคคล และเราจะคุ้มครองตามนโยบายนี้เช่นกัน</li></ol><p>เราจะไม่เก็บรวบรวมข้อมูลที่ไม่เกี่ยวข้องกับบริการวิดีโอเสียงรอสายโดยสมัครใจ เช่น ชื่อ เอกสารประจำตัว ภาพถ่าย หรือตำแหน่งที่ตั้งที่แม่นยำของท่าน หากท่านให้ข้อมูลดังกล่าวผ่านข้อเสนอแนะโดยสมัครใจ เราจะประมวลผลตามนโยบายนี้และใช้เพื่อตอบข้อเสนอแนะของท่านเท่านั้น</p><h2 id="th-3">2. วิธีการใช้ข้อมูลส่วนบุคคล</h2><p>เราประมวลผลข้อมูลส่วนบุคคลของท่านเฉพาะตามวัตถุประสงค์และฐานทางกฎหมายที่เกี่ยวข้อง (มาตรา 24 และมาตรา 26 แห่ง PDPA) ดังนี้:</p><table style="width: auto;"><tbody><tr><td colSpan="1" rowSpan="1" width="auto">วัตถุประสงค์การประมวลผล</td><td colSpan="1" rowSpan="1" width="auto">ฐานทางกฎหมาย</td></tr><tr><td colSpan="1" rowSpan="1" width="auto">สร้างและเข้าสู่ระบบบัญชี ยืนยันหมายเลขโทรศัพท์ ระบุเครือข่ายผู้ให้บริการ ให้บริการเรียกดูเนื้อหาและตั้งค่าเสียงรอสาย</td><td colSpan="1" rowSpan="1" width="auto">จำเป็นเพื่อการปฏิบัติตามสัญญา</td></tr><tr><td colSpan="1" rowSpan="1" width="auto">ดำเนินการสั่งซื้อบริการฟังก์ชันและเนื้อหา ตรวจสอบบันทึกการเรียกเก็บเงิน การยกเลิกและการจัดการสิทธิ์</td><td colSpan="1" rowSpan="1" width="auto">จำเป็นเพื่อการปฏิบัติตามสัญญา</td></tr><tr><td colSpan="1" rowSpan="1" width="auto">การยืนยันตัวตน (ส่งรหัสยืนยันไปยังเครื่องของท่านเมื่อทำรายการที่ละเอียดอ่อน เช่น การยกเลิก)</td><td colSpan="1" rowSpan="1" width="auto">จำเป็นเพื่อการปฏิบัติตามสัญญา</td></tr><tr><td colSpan="1" rowSpan="1" width="auto">รักษาความปลอดภัยของบริการ ป้องกันการฉ้อโกงและการใช้ในทางที่ผิด ตรวจสอบและแก้ไขข้อผิดพลาด</td><td colSpan="1" rowSpan="1" width="auto">ผลประโยชน์โดยชอบด้วยกฎหมาย / ข้อผูกพันตามกฎหมาย</td></tr><tr><td colSpan="1" rowSpan="1" width="auto">ดำเนินการข้อเสนอแนะและคำขอบริการลูกค้า</td><td colSpan="1" rowSpan="1" width="auto">จำเป็นเพื่อการปฏิบัติตามสัญญา</td></tr><tr><td colSpan="1" rowSpan="1" width="auto">แจ้งเตือนเนื้อหาใหม่และประกาศการดำเนินงานอื่น ๆ</td><td colSpan="1" rowSpan="1" width="auto">ความยินยอม (สามารถถอนได้ตลอดเวลา)</td></tr><tr><td colSpan="1" rowSpan="1" width="auto">ทำสถิติการติดตั้ง การใช้งาน และการคงอยู่ของผู้ใช้ วิเคราะห์การเข้าชมหน้าเว็บและผลการแปลง เพื่อปรับปรุงผลิตภัณฑ์และกลยุทธ์การดำเนินงาน (รวมถึงการวัดผลการตลาด)</td><td colSpan="1" rowSpan="1" width="auto">ความยินยอม (สามารถถอนได้ตลอดเวลา)</td></tr><tr><td colSpan="1" rowSpan="1" width="auto">ปฏิบัติตามกฎหมาย ระเบียบข้อบังคับ และข้อกำหนดความสอดคล้องของหน่วยงานกำกับดูแลและผู้ให้บริการ</td><td colSpan="1" rowSpan="1" width="auto">ข้อผูกพันตามกฎหมาย</td></tr></tbody></table><p>เราจะไม่ใช้ข้อมูลส่วนบุคคลของท่านนอกเหนือจากวัตถุประสงค์ข้างต้น หากจำเป็นต้องเปลี่ยนหรือเพิ่มวัตถุประสงค์ เราจะแจ้งให้ท่านทราบอีกครั้งและขอความยินยอมตามที่ PDPA กำหนด (ถ้ามี)</p><p>สำหรับเครื่องมือวิเคราะห์ตามข้อ 6 ของหัวข้อที่ 1 เราปฏิบัติตามข้อกำหนดเรื่องความยินยอมของ PDPA ไทย และใช้ Google Consent Mode ในการจัดการการเก็บรวบรวมข้อมูล: ก่อนที่ท่านจะเลือกให้ความยินยอม การเก็บรวบรวมจะทำงานในโหมดจำกัด (ไม่ใช้เพื่อการโฆษณาเฉพาะบุคคล โดย Google จะประมวลผลเหตุการณ์แบบจำกัด/แบบไม่ใช้คุกกี้หรือเชิงแบบจำลอง); หลังจากท่านให้ความยินยอม จะเก็บรวบรวมแบบสมบูรณ์ แอปจะขอความยินยอมของท่านเมื่อเปิดใช้ครั้งแรก ส่วนหน้าเว็บท่านสามารถเลือกได้ผ่านข้อความแจ้งความยินยอม ท่านสามารถถอนความยินยอมสำหรับการประมวลผลเพื่อการวิเคราะห์ได้ตลอดเวลา (วิธีการดูในหัวข้อ "สิทธิของท่าน") และสามารถรีเซ็ตหรือปิดรหัสโฆษณาบนมือถือในการตั้งค่าอุปกรณ์ได้ (เช่น "รีเซ็ตรหัสโฆษณา" "จำกัดการติดตามโฆษณา" / Opt out of Ads Personalization) หลังจากถอนความยินยอม เราจะหยุดการเก็บรวบรวมเพื่อการวิเคราะห์ที่เกี่ยวข้อง</p><h2 id="th-4">3. การเปิดเผยหรือแบ่งปันข้อมูลส่วนบุคคล</h2><p>เราจะไม่ขายหรือแบ่งปันข้อมูลส่วนบุคคลของท่านแก่บุคคลที่สาม ยกเว้นกรณีต่อไปนี้:</p><ol><li><strong>ผู้ให้บริการโทรคมนาคม (True, AIS และผู้ให้บริการที่จะเชื่อมต่อในอนาคต)</strong>: เพื่อการสั่งซื้อ เปิดใช้บริการ เรียกเก็บเงิน ยกเลิก และระบุเครือข่าย จำเป็นต้องส่งหมายเลขโทรศัพท์และข้อมูลการสั่งซื้อที่จำเป็นไปยังเครือข่ายผู้ให้บริการของท่าน</li><li><strong>แพลตฟอร์ม Huawei</strong>: ในฐานะผู้เชื่อมต่อทางเทคนิคในห่วงโซ่การสั่งซื้อและการจัดส่งเนื้อหา จะประมวลผลเฉพาะข้อมูลที่จำเป็นสำหรับวัตถุประสงค์ข้างต้นเท่านั้น</li><li><strong>ผู้ให้บริการ</strong>: ผู้ให้บริการส่งข้อความรหัสยืนยัน บริการคลาวด์และการจัดเก็บข้อมูล การวิเคราะห์บันทึกข้อผิดพลาด ฯลฯ จะประมวลผลข้อมูลตามคำแนะนำของเราเท่านั้น และอยู่ภายใต้ข้อผูกพันด้านการรักษาความลับและความปลอดภัย</li><li><strong>ผู้ให้บริการวิเคราะห์ (Google) และแพลตฟอร์มโฆษณา/การวัดผล</strong>: Firebase / Google Analytics ที่เชื่อมต่อในแอปและหน้าเว็บที่เกี่ยวข้องให้บริการโดย Google LLC และบริษัทในเครือ ข้อมูลด้านเทคนิคและการใช้งานตามข้อ 6 ของหัวข้อที่ 1 จะถูกส่งไปให้ Google ประมวลผลตามนโยบายความเป็นส่วนตัวของ Google (<a href="https://policies.google.com/privacy" target="">https://policies.google.com/privacy</a>) และข้อกำหนดการคุ้มครองข้อมูลที่เราทำสัญญาไว้กับ Google ส่วนแพลตฟอร์มโฆษณาและการวัดผล (เช่น TikTok, Facebook) จำกัดเฉพาะข้อมูลสถิติการติดตั้งและการแปลงแบบไม่ระบุตัวตน ไม่รวมข้อมูลที่สามารถระบุตัวตนของท่านได้</li><li><strong>ข้อกำหนดตามกฎหมาย</strong>: ตามคำสั่งศาล ข้อกำหนดของหน่วยงานกำกับดูแลหรือกระบวนการทางกฎหมาย หรือในขอบเขตที่จำเป็นเพื่อปกป้องสิทธิและผลประโยชน์อันชอบธรรมของเราหรือบุคคลอื่น หรือเพื่อป้องกันการฉ้อโกง</li></ol><h2 id="th-5">4. ระยะเวลาการเก็บรักษาข้อมูล</h2><p>เราเก็บรักษาข้อมูลส่วนบุคคลของท่านเฉพาะในระยะเวลาที่จำเป็นเพื่อบรรลุวัตถุประสงค์ตามนโยบายนี้:</p><ul><li>ข้อมูลบัญชีและความสัมพันธ์การสั่งซื้อ: เก็บรักษาระหว่างที่ความสัมพันธ์การสั่งซื้อยังมีผล หลังจากยกเลิกหรือปิดบัญชี จะเก็บรักษาตามระยะเวลาที่สั้นที่สุดตามกฎหมายและข้อกำหนดการกระทบยอดของผู้ให้บริการ แล้วจึงลบหรือทำให้เป็นข้อมูลที่ไม่สามารถระบุตัวตนได้</li><li>บันทึกธุรกรรมและการตรวจสอบการเรียกเก็บเงิน: เก็บรักษาตามกฎหมายไทยและข้อกำหนดการชำระบัญชีของผู้ให้บริการ (โดยทั่วไปไม่เกิน 5 ปี)</li><li>บันทึกการใช้งานและข้อมูลอุปกรณ์: โดยทั่วไปไม่เกิน 12 เดือน</li><li>ข้อมูลการวิเคราะห์และสถิติ (ข้อมูลเหตุการณ์ Google Analytics/Firebase): เก็บรักษาตามการตั้งค่าระยะเวลาเก็บรักษาข้อมูลของ Google Analytics (ปัจจุบันไม่เกิน 14 เดือน) เมื่อครบกำหนด Google จะลบหรือทำให้เป็นข้อมูลไม่ระบุตัวตนโดยอัตโนมัติ</li></ul><p>เมื่อครบกำหนดระยะเวลา เราจะลบหรือประมวลผลข้อมูลดังกล่าวในลักษณะที่ไม่สามารถระบุตัวตนได้</p><h2 id="th-6">5. ความปลอดภัยของข้อมูล</h2><p>เราใช้มาตรการความปลอดภัยตามมาตรฐานอุตสาหกรรม (การเข้ารหัสการส่งข้อมูล การควบคุมการเข้าถึง หลักการให้สิทธิ์น้อยที่สุด การตรวจสอบบันทึก ฯลฯ) เพื่อปกป้องข้อมูลส่วนบุคคลของท่านจากการเข้าถึง ใช้ เปิดเผย ดัดแปลง หรือสูญหายโดยไม่ได้รับอนุญาต แต่โปรดทราบว่าการส่งผ่านข้อมูลผ่านอินเทอร์เน็ตหรือเครือข่ายมือถือไม่สามารถรับประกันความปลอดภัยได้อย่างสมบูรณ์ เราจะปรับปรุงมาตรการความปลอดภัยอย่างต่อเนื่อง และในกรณีที่เกิดเหตุข้อมูลรั่วไหลที่กระทบสิทธิของท่าน จะแจ้งคณะกรรมการคุ้มครองข้อมูลส่วนบุคคล (PDPC) และตัวท่านตามที่ PDPA กำหนด</p><h2 id="th-7">6. สิทธิของท่าน</h2><p>ตาม PDPA ท่านมีสิทธิต่อไปนี้เกี่ยวกับข้อมูลส่วนบุคคลของท่าน:</p><ol><li><strong>สิทธิในการรับทราบและเข้าถึง</strong>: สอบถามว่าเรามีข้อมูลส่วนบุคคลของท่านหรือไม่ และขอรับสำเนา</li><li><strong>สิทธิในการแก้ไขให้ถูกต้อง</strong>: ขอให้แก้ไขข้อมูลส่วนบุคคลที่ไม่ถูกต้องหรือล้าสมัย</li><li><strong>สิทธิในการลบ</strong>: ขอให้ลบข้อมูลส่วนบุคคลของท่านในขอบเขตที่กฎหมายอนุญาต</li><li><strong>สิทธิในการระงับการใช้</strong>: ขอให้ระงับการประมวลผลชั่วคราวในกรณีตามที่กฎหมายกำหนด</li><li><strong>สิทธิในการโอนย้ายข้อมูล</strong>: ขอรับข้อมูลส่วนบุคคลที่ท่านให้เราและประมวลผลด้วยวิธีอัตโนมัติ ในรูปแบบอิเล็กทรอนิกส์ที่ใช้ทั่วไป</li><li><strong>สิทธิในการคัดค้าน</strong>: คัดค้านการประมวลผลเพื่อการตลาดโดยตรง (ถ้ามี) ได้ตลอดเวลา</li><li><strong>สิทธิในการถอนความยินยอม</strong>: ถอนความยินยอมสำหรับการประมวลผลที่อาศัยความยินยอมได้ตลอดเวลา (การถอนไม่กระทบความชอบด้วยกฎหมายของการประมวลผลก่อนการถอน)</li><li><strong>สิทธิในการร้องเรียน</strong>: ร้องเรียนต่อคณะกรรมการคุ้มครองข้อมูลส่วนบุคคล (PDPC)</li></ol><p>ท่านสามารถใช้สิทธิข้างต้นผ่านช่องทางที่ระบุในหัวข้อ "ติดต่อเรา" เราจะตอบสนองภายใน 30 วันหลังจากยืนยันตัวตนของท่าน คำขอบางประการอาจได้รับข้อจำกัดจากหน้าที่การเก็บรักษาตามกฎหมาย หากไม่สามารถตอบสนองได้อย่างสมบูรณ์ เราจะอธิบายเหตุผลให้ท่านทราบ</p><h2 id="th-8">7. ผู้เยาว์</h2><p>แอปนี้มุ่งเน้นผู้ใช้บริการโทรคมนาคมในประเทศไทย ไม่ได้ดำเนินการสำหรับเด็กอายุต่ำกว่า 10 ปี หากท่านเป็นผู้เยาว์ กรุณาอ่านนโยบายนี้โดยมีผู้ปกครองกำกับดูแล และใช้แอปเมื่อได้รับความยินยอมจากผู้ปกครองแล้ว หากเราพบว่าเก็บรวบรวมข้อมูลส่วนบุคคลของเด็กโดยไม่ตั้งใจ จะลบออกโดยเร็วที่สุด</p><h2 id="th-9">8. การโอนข้อมูลไปต่างประเทศ</h2><p>ผู้ให้บริการหรือระบบที่เกี่ยวข้องของเราอาจตั้งอยู่นอกประเทศไทย ในการส่งข้อมูลส่วนบุคคลไปยังต่างประเทศ เราจะดำเนินการตามมาตรา 28 แห่ง PDPA โดยตรวจสอบให้แน่ใจว่าปลายทางมีระดับการคุ้มครองข้อมูลส่วนบุคคลที่เพียงพอ หรือมีมาตรการคุ้มครองที่เหมาะสม โดยเฉพาะอย่างยิ่ง ข้อมูลที่เกี่ยวข้องกับเครื่องมือวิเคราะห์ (Firebase / Google Analytics) จะถูกส่งไปยังศูนย์ข้อมูลของ Google ในสหรัฐอเมริกาและประเทศอื่น ๆ</p><h2 id="th-10">9. การเปลี่ยนแปลงนโยบาย</h2><p>เราอาจปรับปรุงนโยบายนี้ตามความเหมาะสม การเปลี่ยนแปลงที่สำคัญจะแจ้งให้ท่านทราบผ่านประกาศในแอป ป๊อปอัป หรือวิธีที่เหมาะสมอื่น ๆ กรุณาตรวจสอบเวอร์ชันล่าสุดเป็นระยะ หากท่านใช้แอปต่อไปหลังการเปลี่ยนแปลงมีผลบังคับใช้ ถือว่าท่านยอมรับนโยบายฉบับปรับปรุง</p><h2 id="th-11">10. ติดต่อเรา</h2><p>ชื่อบริษัท: บริษัท เฉิงตู ฉางโหยว เทียนตี้ เทคโนโลยี จำกัด (Chengdu Changyou Tiandi Technology Co., Ltd.)</p><p>ที่อยู่จดทะเบียน: ชั้น 1 อาคาร 1 เลขที่ 51.53 ถนนลี่หมิน 2 ตำบลหัวหยาง เขตเมืองใหม่เทียนฝู เมืองเฉิงตู มณฑลเสฉวน ประเทศจีน</p><p>อีเมลติดต่อ: <a href="mailto:3751494980@qq.com" target="">3751494980@qq.com</a></p><p>ท่านสามารถติดต่อเราผ่านช่องทาง "ข้อเสนอแนะ" หรือ "ตั้งค่า → บัญชีและบริการ" ภายในแอป</p><p><br></p><p><br></p>
+    </article>
+    <article class="panel prose" id="panel-en" role="tabpanel" aria-labelledby="tab-en" hidden>
+      <p>Chengdu Changyou Tiandi Technology Co., Ltd. (registered address: Floor 1, Building 1, No. 51.53, Limin 2nd Street, Huayang Subdistrict, Tianfu New Area, Chengdu, Sichuan Province, China) (hereinafter "we") is the operator of the Overseas Video Ringtone App (the "App") and the data controller of the personal data processed through the App. The App provides users in Thailand with services for browsing, subscribing to, setting and unsubscribing video ringtone content. Content and subscription capabilities are delivered through integration with telecom operators (True and AIS, possibly other operators in the future) and the Huawei platform.</p><p>We attach great importance to the protection of your personal data and process your personal data in accordance with Thailand's Personal Data Protection Act B.E. 2562 (2019) ("PDPA"). Please read this policy carefully before using the App. By tapping "Agree" or continuing to use the App, you confirm that you have understood and accepted this policy.</p><h2 id="en-1">1. Personal Data We Collect</h2><ol><li><strong>Account and identity information</strong>: your mobile phone number, records of one-time password (OTP) sending and verification, and operator network identification results (True / AIS).</li><li><strong>Subscription and transaction information</strong>: subscription/unsubscription status of the video ringtone function service; records of subscribing to, unsubscribing from, and setting Boxes (content packages) and single tracks as your ringtone; entitlement periods and charging-related records (charging is performed by your operator on our behalf; we do not directly collect your bank card or payment account information).</li><li><strong>Device and log information</strong>: device model, OS version, App version, language settings, IP address, access time and operation logs, used to ensure the stability and security of the service.</li><li><strong>Information you provide voluntarily</strong>: content submitted through in-app feedback or customer service (including email) and the contact details contained therein.</li><li><strong>Push-related information</strong> (in later versions): device push identifiers, used to notify you of new content (you may disable this in system settings).</li><li><strong>Analytics and statistical data (collected automatically by SDKs)</strong>: The App and related landing/download pages integrate analytics tools such as Google Analytics (including Firebase), which automatically collect the following when you visit or use them: device identifiers (such as the mobile advertising ID (GAID/IDFA) or the app-instance ID generated by Google), device model, OS version, language settings, screen resolution, IP address, network/operator information, app and page visit and interaction events (installation, first activation, launch frequency, retention, page views, control taps (such as tapping the download button or requesting an OTP), session duration), and traffic-source parameters (such as UTM parameters). Such data is collected for statistical analysis and usually cannot identify you on its own; however, when combined with other data such as your phone number it may constitute personal data, and we protect it under this policy all the same.</li></ol><p>We do not actively collect information unrelated to the video ringtone service, such as your name, identity documents, photos or precise location. If you voluntarily submit such information through feedback, we will process it under this policy and use it solely to handle your feedback.</p><h2 id="en-2">2. How We Use Personal Data</h2><p>We process your personal data only for the following purposes and on the corresponding legal bases (Articles 24 and 26 of the PDPA):</p><table style="width: auto;"><tbody><tr><td colSpan="1" rowSpan="1" width="auto">Purpose</td><td colSpan="1" rowSpan="1" width="auto">Legal basis</td></tr><tr><td colSpan="1" rowSpan="1" width="auto">Creating and logging into accounts, verifying phone numbers, identifying operator networks, and providing content browsing and ringtone setting services</td><td colSpan="1" rowSpan="1" width="auto">Necessary for the performance of a contract</td></tr><tr><td colSpan="1" rowSpan="1" width="auto">Processing subscriptions to the function service and content, reconciling billing records, unsubscription and entitlement management</td><td colSpan="1" rowSpan="1" width="auto">Necessary for the performance of a contract</td></tr><tr><td colSpan="1" rowSpan="1" width="auto">Identity verification (sending an OTP to your device for sensitive operations such as unsubscription)</td><td colSpan="1" rowSpan="1" width="auto">Necessary for the performance of a contract</td></tr><tr><td colSpan="1" rowSpan="1" width="auto">Service security, fraud and abuse prevention, and troubleshooting</td><td colSpan="1" rowSpan="1" width="auto">Legitimate interests / Legal obligation</td></tr><tr><td colSpan="1" rowSpan="1" width="auto">Handling feedback and customer service requests</td><td colSpan="1" rowSpan="1" width="auto">Necessary for the performance of a contract</td></tr><tr><td colSpan="1" rowSpan="1" width="auto">Sending operational notifications such as new content releases</td><td colSpan="1" rowSpan="1" width="auto">Consent (withdrawable at any time)</td></tr><tr><td colSpan="1" rowSpan="1" width="auto">Compiling statistics on installs, activity and retention, analysing page views and conversion performance, and improving products and operations (including marketing-effect measurement)</td><td colSpan="1" rowSpan="1" width="auto">Consent (withdrawable at any time)</td></tr><tr><td colSpan="1" rowSpan="1" width="auto">Complying with laws and regulations and the compliance requirements of regulators and operators</td><td colSpan="1" rowSpan="1" width="auto">Legal obligation</td></tr></tbody></table><p>We will not use your personal data for purposes other than those stated above. If a purpose needs to be changed or added, we will inform you again and obtain consent as required by the PDPA (where applicable).</p><p>For the analytics tools described in Item 6 of Section 1, we comply with the consent requirements of the Thai PDPA and adopt Google Consent Mode to manage data collection: before you make a consent choice, collection runs in a restricted mode (not used for ad personalisation; events processed by Google in a limited, cookieless/model-based manner); after you consent, full collection applies. On the App, we will request your consent at first launch; on web pages you can make your choice via the consent prompt. You may withdraw your consent to analytics processing at any time (see "Your Rights"), and you may reset or disable your mobile advertising identifier in your device settings (e.g. "Reset advertising ID", "Limit ad tracking" / Opt out of Ads Personalisation). After withdrawal, we will stop the corresponding analytics collection.</p><h2 id="en-3">3. How We Share Personal Data</h2><p>Except in the following circumstances, we will not sell or share your personal data with third parties:</p><ol><li><strong>Telecom operators (True, AIS and operators to be integrated later)</strong>: to enable subscription, activation, charging, unsubscription and network identification, we need to submit the necessary phone number and subscription information to your network operator.</li><li><strong>Huawei platform</strong>: as the technical integration party in the subscription and content delivery chain, it processes only the data necessary for the above purposes.</li><li><strong>Service providers</strong>: providers of OTP message delivery, cloud services and data storage, error log analysis, etc. They process data only on our instructions and are bound by confidentiality and security obligations.</li><li><strong>Analytics provider (Google) and advertising/attribution platforms</strong>: The Firebase / Google Analytics integrated in the App and related pages is provided by Google LLC and its affiliates; the technical and usage data described in Item 6 of Section 1 will be transmitted to and processed by Google in accordance with Google's privacy policy (<a href="https://policies.google.com/privacy" target="">https://policies.google.com/privacy</a>) and the data protection terms we have signed with Google. Advertising and attribution platforms (e.g. TikTok, Facebook) are limited to anonymous installation and conversion statistics, excluding data that can identify you personally.</li><li><strong>Legal requirements</strong>: disclosures required by court orders, regulators or legal process, or to the extent necessary to protect the legitimate rights of us or others or to prevent fraud.</li></ol><h2 id="en-4">4. Data Retention</h2><p>We retain your personal data only for as long as necessary to achieve the purposes described in this policy:</p><ul><li>Account and subscription data: retained while your subscription relationship exists; after unsubscription or account deletion, retained for the shortest period required by law and operator reconciliation requirements, then deleted or anonymised.</li><li>Transaction and billing reconciliation records: retained in accordance with Thai law and operator settlement requirements (usually no more than 5 years).</li><li>Logs and device information: usually no more than 12 months.</li><li>Analytics and statistical data (Google Analytics / Firebase event data): retained in accordance with the Google Analytics data-retention settings (currently no longer than 14 months), after which Google automatically deletes or anonymises it.</li></ul><p>When the retention period expires, we will delete such data or process it in a manner that no longer identifies you.</p><h2 id="en-5">5. Data Security</h2><p>We apply industry-standard security measures (encryption in transit, access control, least-privilege permissions, log auditing, etc.) to protect your personal data against unauthorised access, use, disclosure, alteration or loss. Please note that no method of data transmission over the internet or mobile networks can guarantee absolute security. We will continuously improve our security measures and, in the event of a data breach affecting your rights, notify the Personal Data Protection Committee (PDPC) and you as required by the PDPA.</p><h2 id="en-6">6. Your Rights</h2><p>Under the PDPA, you have the following rights over your personal data:</p><ol><li><strong>Right to be informed and of access</strong>: to check whether we hold your personal data and to obtain a copy;</li><li><strong>Right to rectification</strong>: to request correction of inaccurate or outdated personal data;</li><li><strong>Right to erasure</strong>: to request deletion of your personal data to the extent permitted by law;</li><li><strong>Right to restriction of processing</strong>: to request suspension of processing in certain circumstances;</li><li><strong>Right to data portability</strong>: to obtain, in a commonly used electronic format, personal data you provided to us and that is processed by automated means;</li><li><strong>Right to object</strong>: to object at any time to processing for direct marketing purposes (if any);</li><li><strong>Right to withdraw consent</strong>: to withdraw consent to consent-based processing at any time (withdrawal does not affect the lawfulness of processing before withdrawal);</li><li><strong>Right to lodge a complaint</strong>: to lodge a complaint with the Personal Data Protection Committee (PDPC).</li></ol><p>You may exercise these rights through the channels listed under "Contact Us". We will respond within 30 days after verifying your identity. Some requests may be limited by statutory retention obligations; where a request cannot be fully fulfilled, we will explain the reasons to you.</p><h2 id="en-7">7. Minors</h2><p>The App is intended for subscribers of telecom services in Thailand and is not directed at children under 10 years of age. If you are a minor, please read this policy accompanied by a guardian and use the App with the guardian's consent. If we discover that we have inadvertently collected a child's personal data, we will delete it as soon as possible.</p><h2 id="en-8">8. Cross-Border Transfer</h2><p>Our service providers or associated systems may be located outside Thailand. When transferring personal data abroad, we will, in accordance with Section 28 of the PDPA, ensure that the destination provides an adequate level of data protection or that appropriate safeguards are in place. In particular, data related to the analytics tools (Firebase / Google Analytics) is transmitted to Google's data centres in the United States and other locations.</p><h2 id="en-9">9. Changes to This Policy</h2><p>We may update this policy from time to time. Material changes will be notified to you through in-app announcements, pop-ups or other appropriate means. Please review the latest version regularly. Your continued use of the App after changes take effect constitutes acceptance of the updated policy.</p><h2 id="en-10">10. Contact Us</h2><p>Company: Chengdu Changyou Tiandi Technology Co., Ltd.</p><p>Registered address: Floor 1, Building 1, No. 51.53, Limin 2nd Street, Huayang Subdistrict, Tianfu New Area, Chengdu, Sichuan Province, China</p><p>Contact email: <a href="mailto:3751494980@qq.com" target="">3751494980@qq.com</a></p><p>You may also reach us via "Feedback" or "Settings → Account & Services" in the App.</p><hr/><p><br></p>
+    </article>
+    <article class="panel prose" id="panel-zh" role="tabpanel" aria-labelledby="tab-zh" hidden>
+      
+<p>本页中文为摘要说明。具有约束力的完整文本请以本页 <b>English</b> / <b>ไทย</b> 版本为准（内容来自 VRBT Show 中台正式协议 <code>privacyAgreement</code>）。</p>
+<p>VRBT Show（海外视频彩铃）由 <b>Chengdu Changyou Tiandi Technology Co., Ltd.</b> 运营。应用面向泰国用户，提供视频彩铃浏览、订购、设置与退订等服务，并与电信运营商（TrueMove H · AIS）及平台能力对接。</p>
+<h2 id="zh-1">我们收集的信息</h2>
+<ul>
+<li>账号与身份信息（如手机号登录、验证码）</li>
+<li>订购与交易相关信息</li>
+<li>设备与日志信息</li>
+<li>你自愿提供的信息</li>
+<li>推送相关信息</li>
+<li>用于产品分析的统计数据（如 Firebase / Google Analytics 等第一方分析）</li>
+</ul>
+<h2 id="zh-2">我们如何使用信息</h2>
+<p>用于提供与改进服务、账号管理、订购履约、安全风控与客服支持。我们不会将个人信息出售给数据经纪商。</p>
+<h2 id="zh-3">共享</h2>
+<p>可能与运营商、必要的服务商及法律要求的对象共享；详见英文 / 泰文完整条款。</p>
+<h2 id="zh-4">跨境传输</h2>
+<p>部分处理可能发生在泰国以外地区；分析类数据可能传输至 Google 等服务商的数据中心。详见完整条款。</p>
+<h2 id="zh-5">你的权利与联系</h2>
+<p>你可依法行使访问、更正、删除等权利。联系邮箱：<a href="mailto:wangjianhui@cdcytd.com">wangjianhui@cdcytd.com</a>。</p>
 
-<section id="zh">
-  <h2>隐私政策</h2>
-  <p>VRBT Show 由成都畅游天地科技有限公司（Chengdu Changyou Tiandi Technology Co., Ltd.，以下简称“我们”）提供。本政策说明我们收集哪些信息以及如何使用。</p>
-  <h3>我们收集的信息</h3>
-  <ul>
-    <li><b>未登录时：</b>浏览和试听铃声无需提供任何个人信息。</li>
-    <li><b>手机号登录：</b>我们收集你的手机号，用于发送验证码和识别账号。</li>
-    <li><b>通过 Apple 登录：</b>我们会收到 Apple 提供的用户标识；如果你选择分享，还会收到姓名和邮箱（可能是 Apple 隐藏邮箱）。</li>
-    <li><b>应用内购买：</b>支付由 Apple 处理，我们只接收开通权益所需的交易信息，不会获取你的银行卡信息。</li>
-    <li><b>设备本地数据：</b>外观等设置以及小组件显示的正在播放信息只保存在你的设备上。</li>
-  </ul>
-  <h3>信息的使用</h3>
-  <p>我们仅将信息用于提供服务、管理账号和开通会员权益。我们不出售个人信息，不将其用于广告，也不会跨其他应用或网站追踪你。</p>
-  <h3>保存与删除</h3>
-  <p>账号信息在账号存续期间保存。你可以通过下方邮箱联系我们，申请删除账号及相关数据。</p>
-  <h3>儿童</h3>
-  <p>本应用不以收集 13 岁以下儿童的信息为目的。</p>
-  <h3>联系我们</h3>
-  <p><a href="mailto:chouxiucheng@gmail.com">chouxiucheng@gmail.com</a></p>
-</section>
+    </article>
 
-<footer>© 2026 Chengdu Changyou Tiandi Technology Co., Ltd.</footer>
+    <footer>
+      <span>© 2026 Chengdu Changyou Tiandi Technology Co., Ltd.</span>
+      <span><a href="index.html">Support</a> · Source: getAppConfig / queryByApp</span>
+    </footer>
+  </div>
+<script>
+(function () {
+  var copy = {
+    th: {
+      title: "นโยบายความเป็นส่วนตัว",
+      lede: "นโยบายฉบับสมบูรณ์จากระบบหลังบ้านของ VRBT Show สำหรับผู้ใช้ในประเทศไทย",
+      company: "ผู้ให้บริการ",
+      contact: "ติดต่อ",
+      ops: "ผู้ให้บริการเครือข่าย",
+      updated: "อัปเดตล่าสุด",
+      date: "9 ธันวาคม 2026"
+    },
+    en: {
+      title: "Privacy Policy",
+      lede: "Full legal text served by the VRBT Show backend for users in Thailand.",
+      company: "Operator",
+      contact: "Contact",
+      ops: "Carriers",
+      updated: "Last updated",
+      date: "December 9, 2026"
+    },
+    zh: {
+      title: "隐私政策",
+      lede: "以下中文为摘要；完整法律文本请切换 English / ไทย（来自中台正式协议）。",
+      company: "运营主体",
+      contact: "联系邮箱",
+      ops: "合作运营商",
+      updated: "最近更新",
+      date: "2026年12月9日"
+    }
+  };
+  var tabs = document.querySelectorAll(".langs button");
+  var panels = {
+    th: document.getElementById("panel-th"),
+    en: document.getElementById("panel-en"),
+    zh: document.getElementById("panel-zh")
+  };
+  function setLang(lang) {
+    Object.keys(panels).forEach(function (k) {
+      panels[k].hidden = k !== lang;
+    });
+    tabs.forEach(function (btn) {
+      btn.setAttribute("aria-selected", btn.dataset.lang === lang ? "true" : "false");
+    });
+    var c = copy[lang];
+    document.getElementById("hero-title").textContent = c.title;
+    document.getElementById("hero-lede").textContent = c.lede;
+    document.getElementById("lbl-company").textContent = c.company;
+    document.getElementById("lbl-contact").textContent = c.contact;
+    document.getElementById("lbl-ops").textContent = c.ops;
+    document.getElementById("lbl-updated").textContent = c.updated;
+    document.getElementById("updated-value").textContent = c.date;
+    document.documentElement.lang = lang === "zh" ? "zh-Hans" : lang;
+    try { history.replaceState(null, "", "#" + lang); } catch (e) {}
+  }
+  tabs.forEach(function (btn) {
+    btn.addEventListener("click", function () { setLang(btn.dataset.lang); });
+  });
+  var hash = (location.hash || "").replace("#", "");
+  if (hash === "en" || hash === "zh" || hash === "th") setLang(hash);
+  else setLang("th");
+  var topbar = document.getElementById("topbar");
+  var onScroll = function () {
+    topbar.classList.toggle("is-stuck", window.scrollY > 8);
+  };
+  onScroll();
+  window.addEventListener("scroll", onScroll, { passive: true });
+})();
+</script>
 </body>
 </html>
