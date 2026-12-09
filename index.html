@@ -4,39 +4,108 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>VRBT Show – Support</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@450;500;600;700;800&family=Noto+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-  body { font-family: -apple-system, "Helvetica Neue", "Noto Sans Thai", sans-serif; max-width: 720px; margin: 0 auto; padding: 32px 20px; line-height: 1.6; color: #1d1d1f; }
-  h1 { color: #F50039; }
-  section { margin-bottom: 32px; }
-  a { color: #F50039; }
-  nav a { margin-right: 16px; }
+  :root {
+    --ink: #17191d;
+    --ink-soft: rgba(23, 25, 29, 0.72);
+    --ink-mute: rgba(23, 25, 29, 0.45);
+    --edge: rgba(23, 25, 29, 0.10);
+    --page: #f5f6fa;
+    --brand: #ff0034;
+    --tint: #ffdee6;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    color: var(--ink);
+    background: linear-gradient(180deg, var(--tint) 0%, var(--page) 24%, var(--page) 100%);
+    font-family: "Manrope", "Noto Sans Thai", -apple-system, BlinkMacSystemFont, sans-serif;
+    line-height: 1.65;
+    min-height: 100vh;
+  }
+  a { color: var(--brand); }
+  .shell { width: min(720px, calc(100% - 32px)); margin: 0 auto; padding: 28px 0 64px; position: relative; }
+  .header-art {
+    position: absolute; top: -20px; right: -40px; width: min(320px, 55vw);
+    opacity: 0.45; mix-blend-mode: multiply; pointer-events: none;
+    -webkit-mask-image: radial-gradient(ellipse 55% 60% at 55% 40%, #000 20%, transparent 72%);
+            mask-image: radial-gradient(ellipse 55% 60% at 55% 40%, #000 20%, transparent 72%);
+  }
+  .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: inherit; }
+  .logo { position: relative; width: 40px; height: 40px; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 18px rgba(245,0,57,.28); }
+  .logo img { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .logo .fg { inset: 18.33% 7.92% 19.84% 7.97%; width: auto; height: auto; }
+  .brand strong { display: block; font-size: 15.5px; font-weight: 800; letter-spacing: -0.03em; }
+  .brand span { display: block; font-size: 12px; color: var(--ink-mute); font-weight: 500; margin-top: 2px; }
+  .card {
+    margin-top: 22px; background: rgba(255,255,255,.82); border: 1px solid var(--edge);
+    border-radius: 24px; padding: 26px 24px; box-shadow: 0 20px 48px rgba(23,25,29,.07);
+  }
+  .wordmark { width: min(160px, 48vw); display: block; margin-bottom: 14px; }
+  h1 { margin: 0 0 8px; font-size: 30px; letter-spacing: -.04em; font-weight: 800; }
+  p { color: var(--ink-soft); }
+  nav { display: flex; flex-wrap: wrap; gap: 10px 14px; margin: 18px 0 8px; }
+  nav a {
+    text-decoration: none; font-weight: 650; font-size: 13px;
+    padding: 8px 12px; border-radius: 999px; border: 1px solid var(--edge);
+    background: #fff; color: var(--ink-soft);
+  }
+  nav a[href="privacy.html"] { background: var(--ink); color: #fff; border-color: transparent; }
+  footer { margin-top: 24px; color: var(--ink-mute); font-size: 13px; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; align-items: center; }
+  .footer-mark { height: 28px; }
 </style>
 </head>
 <body>
-<h1>VRBT Show</h1>
-<nav><a href="#th">ไทย</a><a href="#en">English</a><a href="#zh">简体中文</a><a href="privacy.html">Privacy Policy</a></nav>
+  <div class="shell">
+    <img class="header-art" src="assets/home-header-art.png" alt="" aria-hidden="true">
+    <a class="brand" href="index.html">
+      <span class="logo" aria-hidden="true">
+        <img src="assets/brand-logo-bg.svg" alt="">
+        <img class="fg" src="assets/brand-logo-fg.svg" alt="">
+      </span>
+      <span>
+        <strong>VRBT Show</strong>
+        <span>Support</span>
+      </span>
+    </a>
 
-<section id="th">
-  <h2>ศูนย์ช่วยเหลือ</h2>
-  <p>หากมีคำถาม ข้อเสนอแนะ หรือพบปัญหาในการใช้งาน VRBT Show กรุณาติดต่อเราทางอีเมล:
-    <a href="mailto:chouxiucheng@gmail.com">chouxiucheng@gmail.com</a></p>
-  <p>เราจะตอบกลับภายใน 3 วันทำการ</p>
-</section>
+    <section class="card">
+      <img class="wordmark" src="assets/login-logo.svg" alt="VRBT SHOW">
+      <h1>Support</h1>
+      <nav>
+        <a href="#th">ไทย</a>
+        <a href="#en">English</a>
+        <a href="#zh">简体中文</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </nav>
 
-<section id="en">
-  <h2>Support</h2>
-  <p>If you have any questions, feedback or problems using VRBT Show, please email us at
-    <a href="mailto:chouxiucheng@gmail.com">chouxiucheng@gmail.com</a>.</p>
-  <p>We usually reply within 3 business days.</p>
-</section>
+      <div id="th">
+        <h2>ศูนย์ช่วยเหลือ</h2>
+        <p>หากมีคำถาม ข้อเสนอแนะ หรือพบปัญหาในการใช้งาน VRBT Show กรุณาติดต่อเราทางอีเมล:
+          <a href="mailto:wangjianhui@cdcytd.com">wangjianhui@cdcytd.com</a></p>
+        <p>เราจะตอบกลับภายใน 3 วันทำการ</p>
+      </div>
+      <div id="en">
+        <h2>Support</h2>
+        <p>If you have any questions, feedback or problems using VRBT Show, please email us at
+          <a href="mailto:wangjianhui@cdcytd.com">wangjianhui@cdcytd.com</a>.</p>
+        <p>We usually reply within 3 business days.</p>
+      </div>
+      <div id="zh">
+        <h2>技术支持</h2>
+        <p>使用 VRBT Show 时如有任何问题、建议或反馈，请发送邮件至
+          <a href="mailto:wangjianhui@cdcytd.com">wangjianhui@cdcytd.com</a>。</p>
+        <p>我们一般会在 3 个工作日内回复。</p>
+      </div>
+    </section>
 
-<section id="zh">
-  <h2>技术支持</h2>
-  <p>使用 VRBT Show 时如有任何问题、建议或反馈，请发送邮件至
-    <a href="mailto:chouxiucheng@gmail.com">chouxiucheng@gmail.com</a>。</p>
-  <p>我们一般会在 3 个工作日内回复。</p>
-</section>
-
-<footer>© 2026 Chengdu Changyou Tiandi Technology Co., Ltd.</footer>
+    <footer>
+      <img class="footer-mark" src="assets/launch-footer.png" alt="Chengdu Changyou Tiandi Technology Co., Ltd.">
+      <span>© 2026 Chengdu Changyou Tiandi Technology Co., Ltd.</span>
+    </footer>
+  </div>
 </body>
 </html>
